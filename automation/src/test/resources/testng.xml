@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="PolicyManagementTestSuite" parallel="tests" thread-count="2" verbose="1">
+    <parameter name="baseUrl" value="http://localhost:3000" />
+    <parameter name="browser" value="chrome" />
+    <parameter name="headless" value="false" />
+    
+    <listeners>
+        <listener class-name="com.policymanagement.automation.listeners.ExtentReportListener" />
+        <listener class-name="com.policymanagement.automation.listeners.ScreenshotListener" />
+        <listener class-name="io.qameta.allure.testng.AllureTestNg" />
+    </listeners>
+    
+    <!-- Smoke Test Suite -->
+    <test name="SmokeTests" preserve-order="true">
+        <parameter name="testType" value="smoke" />
+        <groups>
+            <run>
+                <include name="smoke" />
+            </run>
+        </groups>
+        <classes>
+            <class name="com.policymanagement.automation.tests.LoginTest">
+                <methods>
+                    <include name="testValidLogin" />
+                    <include name="testInvalidLogin" />
+                </methods>
+            </class>
+            <class name="com.policymanagement.automation.tests.DashboardTest">
+                <methods>
+                    <include name="testDashboardLoading" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+    <!-- Regression Test Suite -->
+    <test name="RegressionTests" preserve-order="true">
+        <parameter name="testType" value="regression" />
+        <groups>
+            <run>
+                <include name="regression" />
+            </run>
+        </groups>
+        <classes>
+            <class name="com.policymanagement.automation.tests.LoginTest" />
+            <class name="com.policymanagement.automation.tests.DashboardTest" />
+            <class name="com.policymanagement.automation.tests.PolicyTest" />
+            <class name="com.policymanagement.automation.tests.PremiumPaymentTest" />
+            <class name="com.policymanagement.automation.tests.ClaimsTest" />
+            <class name="com.policymanagement.automation.tests.ServiceRequestTest" />
+        </classes>
+    </test>
+    
+    <!-- End-to-End Test Suite -->
+    <test name="EndToEndTests" preserve-order="true">
+        <parameter name="testType" value="e2e" />
+        <groups>
+            <run>
+                <include name="e2e" />
+            </run>
+        </groups>
+        <classes>
+            <class name="com.policymanagement.automation.tests.EndToEndTest" />
+        </classes>
+    </test>
+</suite>
