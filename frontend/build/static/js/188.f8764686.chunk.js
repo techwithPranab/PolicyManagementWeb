@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkpolicy_management_frontend=self.webpackChunkpolicy_management_frontend||[]).push([[188],{5188:(e,n,a)=>{a.r(n),a.d(n,{default:()=>s});a(5043);var t=a(579);const s=()=>(0,t.jsxs)("div",{style:{padding:"2rem"},children:[(0,t.jsx)("h1",{children:"My Profile"}),(0,t.jsx)("p",{children:"View and update your personal information, contact details, and account settings here."})]})}}]);
+//# sourceMappingURL=188.f8764686.chunk.js.map

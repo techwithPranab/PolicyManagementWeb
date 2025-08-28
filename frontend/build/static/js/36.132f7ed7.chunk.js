@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkpolicy_management_frontend=self.webpackChunkpolicy_management_frontend||[]).push([[36],{1036:(e,n,t)=>{t.r(n),t.d(n,{default:()=>i});t(5043);var a=t(579);const i=()=>(0,a.jsxs)("div",{style:{padding:"2rem"},children:[(0,a.jsx)("h1",{children:"Notifications"}),(0,a.jsx)("p",{children:"Here you will see important alerts, reminders, and updates related to your policies, claims, and account activity."})]})}}]);
+//# sourceMappingURL=36.132f7ed7.chunk.js.map
